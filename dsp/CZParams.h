@@ -1,0 +1,181 @@
+// STS-CZ1 — STS LABS by Stereotape Syndicate
+// Copyright (C) 2026 STS LABS by Stereotape Syndicate
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
+// The parameter table (order = the host's parameter ids: append, never reorder). ui/params.json lists the same
+// parameters for the interface: change both together.
+#pragma once
+
+enum EParam {
+  kL1Wa = 0, kL1Wb, kL1Dcw, kL1Kfw, kL1Kfa, kL1Velw, kL1Vela, kL1Pdep, kL1Ar1, kL1Ar2, kL1Ar3, kL1Ar4, kL1Ar5, kL1Ar6, kL1Ar7, kL1Ar8, kL1Al1, kL1Al2, kL1Al3, kL1Al4, kL1Al5, kL1Al6, kL1Al7, kL1Al8, kL1As, kL1Ae, kL1Wr1, kL1Wr2, kL1Wr3, kL1Wr4, kL1Wr5, kL1Wr6, kL1Wr7, kL1Wr8, kL1Wl1, kL1Wl2, kL1Wl3, kL1Wl4, kL1Wl5, kL1Wl6, kL1Wl7, kL1Wl8, kL1Ws, kL1We, kL1Pr1, kL1Pr2, kL1Pr3, kL1Pr4, kL1Pr5, kL1Pr6, kL1Pr7, kL1Pr8, kL1Pl1, kL1Pl2, kL1Pl3, kL1Pl4, kL1Pl5, kL1Pl6, kL1Pl7, kL1Pl8, kL1Ps, kL1Pe, kL2Wa, kL2Wb, kL2Dcw, kL2Kfw, kL2Kfa, kL2Velw, kL2Vela, kL2Pdep, kL2Ar1, kL2Ar2, kL2Ar3, kL2Ar4, kL2Ar5, kL2Ar6, kL2Ar7, kL2Ar8, kL2Al1, kL2Al2, kL2Al3, kL2Al4, kL2Al5, kL2Al6, kL2Al7, kL2Al8, kL2As, kL2Ae, kL2Wr1, kL2Wr2, kL2Wr3, kL2Wr4, kL2Wr5, kL2Wr6, kL2Wr7, kL2Wr8, kL2Wl1, kL2Wl2, kL2Wl3, kL2Wl4, kL2Wl5, kL2Wl6, kL2Wl7, kL2Wl8, kL2Ws, kL2We, kL2Pr1, kL2Pr2, kL2Pr3, kL2Pr4, kL2Pr5, kL2Pr6, kL2Pr7, kL2Pr8, kL2Pl1, kL2Pl2, kL2Pl3, kL2Pl4, kL2Pl5, kL2Pl6, kL2Pl7, kL2Pl8, kL2Ps, kL2Pe, kLsel, kModm, kOct, kDOct, kDNote, kDFine, kVibWave, kVibDelay, kVibRate, kVibDepth, kChr, kWdest, kVmode, kPvoices, kLegato, kHold, kGlide, kBendv, kHq, kVol, kTune,
+  kNumParams
+};
+
+struct CZParamSpec { const char* key; const char* name; const char* shortName; double min, max, init;
+  int nEnum; const char* const* enumLabels; const char* unit; const char* gen; double scale, off; };
+
+static const char* const kE0[] = { "Saw", "Square", "Pulse", "Double Sine", "Saw-Pulse", "Reso 1", "Reso 2", "Reso 3" };
+static const char* const kE1[] = { "Off", "Saw", "Square", "Pulse", "Double Sine", "Saw-Pulse", "Reso 1", "Reso 2", "Reso 3" };
+static const char* const kE2[] = { "1", "2", "1+2", "1+1'" };
+static const char* const kE3[] = { "Off", "Ring", "Noise" };
+static const char* const kE4[] = { "Triangle", "Saw Up", "Saw Down", "Square" };
+static const char* const kE5[] = { "Vibrato", "DCW" };
+static const char* const kE6[] = { "Mono", "Poly" };
+static const char* const kE7[] = { "Off", "On" };
+static const char* const kE8[] = { "2×", "4×" };
+
+static const CZParamSpec kCZParams[kNumParams] = {
+  { "l1_wa", "Line 1 Wave A", "L1 Wave A", 0.0, 7.0, 0.0, 8, kE0, "enum", "l1_wa", 1.0, 0.0 },
+  { "l1_wb", "Line 1 Wave B", "L1 Wave B", 0.0, 8.0, 0.0, 9, kE1, "enum", "l1_wb", 1.0, 0.0 },
+  { "l1_dcw", "Line 1 DCW", "L1 DCW", 0.0, 100.0, 0.0, 0, nullptr, "pct", "l1_dcw", 0.01, 0.0 },
+  { "l1_kfw", "Line 1 DCW Key Follow", "L1 DCW KF", 0.0, 9.0, 0.0, 0, nullptr, "int", "l1_kfw", 1.0, 0.0 },
+  { "l1_kfa", "Line 1 DCA Key Follow", "L1 DCA KF", 0.0, 9.0, 0.0, 0, nullptr, "int", "l1_kfa", 1.0, 0.0 },
+  { "l1_velw", "Line 1 Velocity > DCW", "L1 Vel>DCW", 0.0, 100.0, 0.0, 0, nullptr, "pct", "l1_velw", 0.01, 0.0 },
+  { "l1_vela", "Line 1 Velocity > DCA", "L1 Vel>DCA", 0.0, 100.0, 50.0, 0, nullptr, "pct", "l1_vela", 0.01, 0.0 },
+  { "l1_pdep", "Line 1 DCO Env Depth", "L1 DCO Dep", 0.0, 48.0, 24.0, 0, nullptr, "int", "l1_pdep", 1.0, 0.0 },
+  { "l1_ar1", "L1 DCA Rate 1", "DCA1 R1", 0.0, 99.0, 99.0, 0, nullptr, "int", "l1_ar1", 1.0, 0.0 },
+  { "l1_ar2", "L1 DCA Rate 2", "DCA1 R2", 0.0, 99.0, 60.0, 0, nullptr, "int", "l1_ar2", 1.0, 0.0 },
+  { "l1_ar3", "L1 DCA Rate 3", "DCA1 R3", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_ar3", 1.0, 0.0 },
+  { "l1_ar4", "L1 DCA Rate 4", "DCA1 R4", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_ar4", 1.0, 0.0 },
+  { "l1_ar5", "L1 DCA Rate 5", "DCA1 R5", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_ar5", 1.0, 0.0 },
+  { "l1_ar6", "L1 DCA Rate 6", "DCA1 R6", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_ar6", 1.0, 0.0 },
+  { "l1_ar7", "L1 DCA Rate 7", "DCA1 R7", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_ar7", 1.0, 0.0 },
+  { "l1_ar8", "L1 DCA Rate 8", "DCA1 R8", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_ar8", 1.0, 0.0 },
+  { "l1_al1", "L1 DCA Level 1", "DCA1 L1", 0.0, 99.0, 99.0, 0, nullptr, "int", "l1_al1", 1.0, 0.0 },
+  { "l1_al2", "L1 DCA Level 2", "DCA1 L2", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al2", 1.0, 0.0 },
+  { "l1_al3", "L1 DCA Level 3", "DCA1 L3", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al3", 1.0, 0.0 },
+  { "l1_al4", "L1 DCA Level 4", "DCA1 L4", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al4", 1.0, 0.0 },
+  { "l1_al5", "L1 DCA Level 5", "DCA1 L5", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al5", 1.0, 0.0 },
+  { "l1_al6", "L1 DCA Level 6", "DCA1 L6", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al6", 1.0, 0.0 },
+  { "l1_al7", "L1 DCA Level 7", "DCA1 L7", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al7", 1.0, 0.0 },
+  { "l1_al8", "L1 DCA Level 8", "DCA1 L8", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_al8", 1.0, 0.0 },
+  { "l1_as", "L1 DCA Sustain", "DCA1 Sus", 0.0, 8.0, 1.0, 0, nullptr, "int", "l1_as", 1.0, 0.0 },
+  { "l1_ae", "L1 DCA End", "DCA1 End", 1.0, 8.0, 2.0, 0, nullptr, "int", "l1_ae", 1.0, 0.0 },
+  { "l1_wr1", "L1 DCW Rate 1", "DCW1 R1", 0.0, 99.0, 70.0, 0, nullptr, "int", "l1_wr1", 1.0, 0.0 },
+  { "l1_wr2", "L1 DCW Rate 2", "DCW1 R2", 0.0, 99.0, 40.0, 0, nullptr, "int", "l1_wr2", 1.0, 0.0 },
+  { "l1_wr3", "L1 DCW Rate 3", "DCW1 R3", 0.0, 99.0, 60.0, 0, nullptr, "int", "l1_wr3", 1.0, 0.0 },
+  { "l1_wr4", "L1 DCW Rate 4", "DCW1 R4", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_wr4", 1.0, 0.0 },
+  { "l1_wr5", "L1 DCW Rate 5", "DCW1 R5", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_wr5", 1.0, 0.0 },
+  { "l1_wr6", "L1 DCW Rate 6", "DCW1 R6", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_wr6", 1.0, 0.0 },
+  { "l1_wr7", "L1 DCW Rate 7", "DCW1 R7", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_wr7", 1.0, 0.0 },
+  { "l1_wr8", "L1 DCW Rate 8", "DCW1 R8", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_wr8", 1.0, 0.0 },
+  { "l1_wl1", "L1 DCW Level 1", "DCW1 L1", 0.0, 99.0, 60.0, 0, nullptr, "int", "l1_wl1", 1.0, 0.0 },
+  { "l1_wl2", "L1 DCW Level 2", "DCW1 L2", 0.0, 99.0, 25.0, 0, nullptr, "int", "l1_wl2", 1.0, 0.0 },
+  { "l1_wl3", "L1 DCW Level 3", "DCW1 L3", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_wl3", 1.0, 0.0 },
+  { "l1_wl4", "L1 DCW Level 4", "DCW1 L4", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_wl4", 1.0, 0.0 },
+  { "l1_wl5", "L1 DCW Level 5", "DCW1 L5", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_wl5", 1.0, 0.0 },
+  { "l1_wl6", "L1 DCW Level 6", "DCW1 L6", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_wl6", 1.0, 0.0 },
+  { "l1_wl7", "L1 DCW Level 7", "DCW1 L7", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_wl7", 1.0, 0.0 },
+  { "l1_wl8", "L1 DCW Level 8", "DCW1 L8", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_wl8", 1.0, 0.0 },
+  { "l1_ws", "L1 DCW Sustain", "DCW1 Sus", 0.0, 8.0, 2.0, 0, nullptr, "int", "l1_ws", 1.0, 0.0 },
+  { "l1_we", "L1 DCW End", "DCW1 End", 1.0, 8.0, 3.0, 0, nullptr, "int", "l1_we", 1.0, 0.0 },
+  { "l1_pr1", "L1 DCO Rate 1", "DCO1 R1", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr1", 1.0, 0.0 },
+  { "l1_pr2", "L1 DCO Rate 2", "DCO1 R2", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr2", 1.0, 0.0 },
+  { "l1_pr3", "L1 DCO Rate 3", "DCO1 R3", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr3", 1.0, 0.0 },
+  { "l1_pr4", "L1 DCO Rate 4", "DCO1 R4", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr4", 1.0, 0.0 },
+  { "l1_pr5", "L1 DCO Rate 5", "DCO1 R5", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr5", 1.0, 0.0 },
+  { "l1_pr6", "L1 DCO Rate 6", "DCO1 R6", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr6", 1.0, 0.0 },
+  { "l1_pr7", "L1 DCO Rate 7", "DCO1 R7", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr7", 1.0, 0.0 },
+  { "l1_pr8", "L1 DCO Rate 8", "DCO1 R8", 0.0, 99.0, 50.0, 0, nullptr, "int", "l1_pr8", 1.0, 0.0 },
+  { "l1_pl1", "L1 DCO Level 1", "DCO1 L1", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl1", 1.0, 0.0 },
+  { "l1_pl2", "L1 DCO Level 2", "DCO1 L2", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl2", 1.0, 0.0 },
+  { "l1_pl3", "L1 DCO Level 3", "DCO1 L3", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl3", 1.0, 0.0 },
+  { "l1_pl4", "L1 DCO Level 4", "DCO1 L4", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl4", 1.0, 0.0 },
+  { "l1_pl5", "L1 DCO Level 5", "DCO1 L5", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl5", 1.0, 0.0 },
+  { "l1_pl6", "L1 DCO Level 6", "DCO1 L6", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl6", 1.0, 0.0 },
+  { "l1_pl7", "L1 DCO Level 7", "DCO1 L7", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl7", 1.0, 0.0 },
+  { "l1_pl8", "L1 DCO Level 8", "DCO1 L8", 0.0, 99.0, 0.0, 0, nullptr, "int", "l1_pl8", 1.0, 0.0 },
+  { "l1_ps", "L1 DCO Sustain", "DCO1 Sus", 0.0, 8.0, 1.0, 0, nullptr, "int", "l1_ps", 1.0, 0.0 },
+  { "l1_pe", "L1 DCO End", "DCO1 End", 1.0, 8.0, 1.0, 0, nullptr, "int", "l1_pe", 1.0, 0.0 },
+  { "l2_wa", "Line 2 Wave A", "L2 Wave A", 0.0, 7.0, 0.0, 8, kE0, "enum", "l2_wa", 1.0, 0.0 },
+  { "l2_wb", "Line 2 Wave B", "L2 Wave B", 0.0, 8.0, 0.0, 9, kE1, "enum", "l2_wb", 1.0, 0.0 },
+  { "l2_dcw", "Line 2 DCW", "L2 DCW", 0.0, 100.0, 0.0, 0, nullptr, "pct", "l2_dcw", 0.01, 0.0 },
+  { "l2_kfw", "Line 2 DCW Key Follow", "L2 DCW KF", 0.0, 9.0, 0.0, 0, nullptr, "int", "l2_kfw", 1.0, 0.0 },
+  { "l2_kfa", "Line 2 DCA Key Follow", "L2 DCA KF", 0.0, 9.0, 0.0, 0, nullptr, "int", "l2_kfa", 1.0, 0.0 },
+  { "l2_velw", "Line 2 Velocity > DCW", "L2 Vel>DCW", 0.0, 100.0, 0.0, 0, nullptr, "pct", "l2_velw", 0.01, 0.0 },
+  { "l2_vela", "Line 2 Velocity > DCA", "L2 Vel>DCA", 0.0, 100.0, 50.0, 0, nullptr, "pct", "l2_vela", 0.01, 0.0 },
+  { "l2_pdep", "Line 2 DCO Env Depth", "L2 DCO Dep", 0.0, 48.0, 24.0, 0, nullptr, "int", "l2_pdep", 1.0, 0.0 },
+  { "l2_ar1", "L2 DCA Rate 1", "DCA2 R1", 0.0, 99.0, 99.0, 0, nullptr, "int", "l2_ar1", 1.0, 0.0 },
+  { "l2_ar2", "L2 DCA Rate 2", "DCA2 R2", 0.0, 99.0, 60.0, 0, nullptr, "int", "l2_ar2", 1.0, 0.0 },
+  { "l2_ar3", "L2 DCA Rate 3", "DCA2 R3", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_ar3", 1.0, 0.0 },
+  { "l2_ar4", "L2 DCA Rate 4", "DCA2 R4", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_ar4", 1.0, 0.0 },
+  { "l2_ar5", "L2 DCA Rate 5", "DCA2 R5", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_ar5", 1.0, 0.0 },
+  { "l2_ar6", "L2 DCA Rate 6", "DCA2 R6", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_ar6", 1.0, 0.0 },
+  { "l2_ar7", "L2 DCA Rate 7", "DCA2 R7", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_ar7", 1.0, 0.0 },
+  { "l2_ar8", "L2 DCA Rate 8", "DCA2 R8", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_ar8", 1.0, 0.0 },
+  { "l2_al1", "L2 DCA Level 1", "DCA2 L1", 0.0, 99.0, 99.0, 0, nullptr, "int", "l2_al1", 1.0, 0.0 },
+  { "l2_al2", "L2 DCA Level 2", "DCA2 L2", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al2", 1.0, 0.0 },
+  { "l2_al3", "L2 DCA Level 3", "DCA2 L3", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al3", 1.0, 0.0 },
+  { "l2_al4", "L2 DCA Level 4", "DCA2 L4", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al4", 1.0, 0.0 },
+  { "l2_al5", "L2 DCA Level 5", "DCA2 L5", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al5", 1.0, 0.0 },
+  { "l2_al6", "L2 DCA Level 6", "DCA2 L6", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al6", 1.0, 0.0 },
+  { "l2_al7", "L2 DCA Level 7", "DCA2 L7", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al7", 1.0, 0.0 },
+  { "l2_al8", "L2 DCA Level 8", "DCA2 L8", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_al8", 1.0, 0.0 },
+  { "l2_as", "L2 DCA Sustain", "DCA2 Sus", 0.0, 8.0, 1.0, 0, nullptr, "int", "l2_as", 1.0, 0.0 },
+  { "l2_ae", "L2 DCA End", "DCA2 End", 1.0, 8.0, 2.0, 0, nullptr, "int", "l2_ae", 1.0, 0.0 },
+  { "l2_wr1", "L2 DCW Rate 1", "DCW2 R1", 0.0, 99.0, 70.0, 0, nullptr, "int", "l2_wr1", 1.0, 0.0 },
+  { "l2_wr2", "L2 DCW Rate 2", "DCW2 R2", 0.0, 99.0, 40.0, 0, nullptr, "int", "l2_wr2", 1.0, 0.0 },
+  { "l2_wr3", "L2 DCW Rate 3", "DCW2 R3", 0.0, 99.0, 60.0, 0, nullptr, "int", "l2_wr3", 1.0, 0.0 },
+  { "l2_wr4", "L2 DCW Rate 4", "DCW2 R4", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_wr4", 1.0, 0.0 },
+  { "l2_wr5", "L2 DCW Rate 5", "DCW2 R5", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_wr5", 1.0, 0.0 },
+  { "l2_wr6", "L2 DCW Rate 6", "DCW2 R6", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_wr6", 1.0, 0.0 },
+  { "l2_wr7", "L2 DCW Rate 7", "DCW2 R7", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_wr7", 1.0, 0.0 },
+  { "l2_wr8", "L2 DCW Rate 8", "DCW2 R8", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_wr8", 1.0, 0.0 },
+  { "l2_wl1", "L2 DCW Level 1", "DCW2 L1", 0.0, 99.0, 60.0, 0, nullptr, "int", "l2_wl1", 1.0, 0.0 },
+  { "l2_wl2", "L2 DCW Level 2", "DCW2 L2", 0.0, 99.0, 25.0, 0, nullptr, "int", "l2_wl2", 1.0, 0.0 },
+  { "l2_wl3", "L2 DCW Level 3", "DCW2 L3", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_wl3", 1.0, 0.0 },
+  { "l2_wl4", "L2 DCW Level 4", "DCW2 L4", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_wl4", 1.0, 0.0 },
+  { "l2_wl5", "L2 DCW Level 5", "DCW2 L5", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_wl5", 1.0, 0.0 },
+  { "l2_wl6", "L2 DCW Level 6", "DCW2 L6", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_wl6", 1.0, 0.0 },
+  { "l2_wl7", "L2 DCW Level 7", "DCW2 L7", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_wl7", 1.0, 0.0 },
+  { "l2_wl8", "L2 DCW Level 8", "DCW2 L8", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_wl8", 1.0, 0.0 },
+  { "l2_ws", "L2 DCW Sustain", "DCW2 Sus", 0.0, 8.0, 2.0, 0, nullptr, "int", "l2_ws", 1.0, 0.0 },
+  { "l2_we", "L2 DCW End", "DCW2 End", 1.0, 8.0, 3.0, 0, nullptr, "int", "l2_we", 1.0, 0.0 },
+  { "l2_pr1", "L2 DCO Rate 1", "DCO2 R1", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr1", 1.0, 0.0 },
+  { "l2_pr2", "L2 DCO Rate 2", "DCO2 R2", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr2", 1.0, 0.0 },
+  { "l2_pr3", "L2 DCO Rate 3", "DCO2 R3", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr3", 1.0, 0.0 },
+  { "l2_pr4", "L2 DCO Rate 4", "DCO2 R4", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr4", 1.0, 0.0 },
+  { "l2_pr5", "L2 DCO Rate 5", "DCO2 R5", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr5", 1.0, 0.0 },
+  { "l2_pr6", "L2 DCO Rate 6", "DCO2 R6", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr6", 1.0, 0.0 },
+  { "l2_pr7", "L2 DCO Rate 7", "DCO2 R7", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr7", 1.0, 0.0 },
+  { "l2_pr8", "L2 DCO Rate 8", "DCO2 R8", 0.0, 99.0, 50.0, 0, nullptr, "int", "l2_pr8", 1.0, 0.0 },
+  { "l2_pl1", "L2 DCO Level 1", "DCO2 L1", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl1", 1.0, 0.0 },
+  { "l2_pl2", "L2 DCO Level 2", "DCO2 L2", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl2", 1.0, 0.0 },
+  { "l2_pl3", "L2 DCO Level 3", "DCO2 L3", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl3", 1.0, 0.0 },
+  { "l2_pl4", "L2 DCO Level 4", "DCO2 L4", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl4", 1.0, 0.0 },
+  { "l2_pl5", "L2 DCO Level 5", "DCO2 L5", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl5", 1.0, 0.0 },
+  { "l2_pl6", "L2 DCO Level 6", "DCO2 L6", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl6", 1.0, 0.0 },
+  { "l2_pl7", "L2 DCO Level 7", "DCO2 L7", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl7", 1.0, 0.0 },
+  { "l2_pl8", "L2 DCO Level 8", "DCO2 L8", 0.0, 99.0, 0.0, 0, nullptr, "int", "l2_pl8", 1.0, 0.0 },
+  { "l2_ps", "L2 DCO Sustain", "DCO2 Sus", 0.0, 8.0, 1.0, 0, nullptr, "int", "l2_ps", 1.0, 0.0 },
+  { "l2_pe", "L2 DCO End", "DCO2 End", 1.0, 8.0, 1.0, 0, nullptr, "int", "l2_pe", 1.0, 0.0 },
+  { "lsel", "Line Select", "Line Sel", 0.0, 3.0, 0.0, 4, kE2, "enum", "lsel", 1.0, 0.0 },
+  { "modm", "Modulation", "Mod", 0.0, 2.0, 0.0, 3, kE3, "enum", "modm", 1.0, 0.0 },
+  { "oct", "Octave", "Octave", -1.0, 1.0, 0.0, 0, nullptr, "int", "oct", 1.0, 0.0 },
+  { "d_oct", "Detune Octave", "Det Oct", -3.0, 3.0, 0.0, 0, nullptr, "int", "d_oct", 1.0, 0.0 },
+  { "d_note", "Detune Note", "Det Note", -11.0, 11.0, 0.0, 0, nullptr, "int", "d_note", 1.0, 0.0 },
+  { "d_fine", "Detune Fine", "Det Fine", -60.0, 60.0, 0.0, 0, nullptr, "int", "d_fine", 1.0, 0.0 },
+  { "vib_wave", "Vibrato Wave", "Vib Wave", 0.0, 3.0, 0.0, 4, kE4, "enum", "vib_wave", 1.0, 0.0 },
+  { "vib_delay", "Vibrato Delay", "Vib Delay", 0.0, 99.0, 0.0, 0, nullptr, "int", "vib_delay", 1.0, 0.0 },
+  { "vib_rate", "Vibrato Rate", "Vib Rate", 0.0, 99.0, 50.0, 0, nullptr, "int", "vib_rate", 1.0, 0.0 },
+  { "vib_depth", "Vibrato Depth", "Vib Depth", 0.0, 99.0, 0.0, 0, nullptr, "int", "vib_depth", 1.0, 0.0 },
+  { "chr", "Character", "Character", 0.0, 100.0, 50.0, 0, nullptr, "pct", "chr", 0.01, 0.0 },
+  { "wdest", "Wheel", "Wheel", 0.0, 1.0, 0.0, 2, kE5, "enum", "wdest", 1.0, 0.0 },
+  { "vmode", "Voice Mode", "Mode", 0.0, 1.0, 1.0, 2, kE6, "enum", nullptr, 1.0, 0.0 },
+  { "pvoices", "Poly Voices", "Voices", 2.0, 8.0, 8.0, 0, nullptr, "int", nullptr, 1.0, 0.0 },
+  { "legato", "Legato", "Legato", 0.0, 1.0, 1.0, 2, kE7, "enum", "legato", 1.0, 0.0 },
+  { "hold", "Hold", "Hold", 0.0, 1.0, 0.0, 2, kE7, "enum", nullptr, 1.0, 0.0 },
+  { "glide", "Glide", "Glide", 0.0, 100.0, 0.0, 0, nullptr, "pct", "glide", 0.01, 0.0 },
+  { "bendv", "Bend Range", "Bend", 0.0, 12.0, 2.0, 0, nullptr, "int", "bendv", 1.0, 0.0 },
+  { "hq", "Oversampling", "Quality", 0.0, 1.0, 1.0, 2, kE8, "enum", "hq", 1.0, 0.0 },
+  { "vol", "Volume", "Volume", 0.0, 100.0, 25.0, 0, nullptr, "pct", "vol", 0.04, 0.0 },
+  { "tune", "Master Tune", "Tune", -100.0, 100.0, 0.0, 0, nullptr, "pct", "tune", 0.01, 0.0 },
+};
+
+// the older plugin (with the sequencer): its parameter count, and where each of its parameters is now (−1: gone)
+constexpr int kCZLegacyParams = 235;
+static const int kCZLegacyMap[kCZLegacyParams] = { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 };
+
+constexpr int kCZMeterLen = 640;
+constexpr int kCZVoices = 8, kCZVtStride = 5, kCZMVoice = 0, kCZMVStride = 12;
+constexpr int kCZMeterBuf = 1024, kCZVtabBuf = 64;

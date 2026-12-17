@@ -1,0 +1,102 @@
+{
+ "bend-wheel-dcw.json": {
+  "samples": 134400,
+  "rms": 0.1546726957,
+  "peak": 0.3505919782
+ },
+ "env-steps.json": {
+  "samples": 192000,
+  "rms": 0.1195615379,
+  "peak": 0.3408068973
+ },
+ "hold-chr.json": {
+  "samples": 144000,
+  "rms": 0.2241293486,
+  "peak": 0.5332273838
+ },
+ "hq-2x-high.json": {
+  "samples": 76800,
+  "rms": 0.1478344718,
+  "peak": 0.278351452
+ },
+ "init-chord.json": {
+  "samples": 134400,
+  "rms": 0.2164452537,
+  "peak": 0.7975957466
+ },
+ "line11p.json": {
+  "samples": 96000,
+  "rms": 0.206684194,
+  "peak": 0.4588072511
+ },
+ "line12-detune.json": {
+  "samples": 115200,
+  "rms": 0.2147435318,
+  "peak": 0.5019400308
+ },
+ "mono-legato-glide.json": {
+  "samples": 134400,
+  "rms": 0.1563820835,
+  "peak": 0.3065413569
+ },
+ "noise.json": {
+  "samples": 96000,
+  "rms": 0.1497369108,
+  "peak": 0.4847272781
+ },
+ "poly-steal.json": {
+  "samples": 153600,
+  "rms": 0.2666270671,
+  "peak": 0.7340766113
+ },
+ "preset-formant-scream.json": {
+  "samples": 172800,
+  "rms": 0.1679091305,
+  "peak": 0.6763554715
+ },
+ "preset-noise-riser.json": {
+  "samples": 172800,
+  "rms": 0.1853245599,
+  "peak": 0.7584066152
+ },
+ "preset-slap-ring-bass.json": {
+  "samples": 172800,
+  "rms": 0.1216117776,
+  "peak": 0.7329754293
+ },
+ "preset-tine-piano.json": {
+  "samples": 172800,
+  "rms": 0.1107525212,
+  "peak": 0.7076899501
+ },
+ "reso.json": {
+  "samples": 115200,
+  "rms": 0.121075893,
+  "peak": 0.3484115068
+ },
+ "ring.json": {
+  "samples": 96000,
+  "rms": 0.1705882834,
+  "peak": 0.5525635209
+ },
+ "vel-keyfollow.json": {
+  "samples": 134400,
+  "rms": 0.1184572435,
+  "peak": 0.3114567505
+ },
+ "vibrato-delay.json": {
+  "samples": 153600,
+  "rms": 0.154592216,
+  "peak": 0.2821704674
+ },
+ "waves-a.json": {
+  "samples": 153600,
+  "rms": 0.1385998266,
+  "peak": 0.3717553396
+ },
+ "waves-b-saw-pulse.json": {
+  "samples": 96000,
+  "rms": 0.1542345386,
+  "peak": 0.3557035015
+ }
+}

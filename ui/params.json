@@ -1,0 +1,1017 @@
+[
+ {
+  "name": "g_l1_wa",
+  "min": 0,
+  "max": 7,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wb",
+  "min": 0,
+  "max": 8,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_dcw",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_l1_kfw",
+  "min": 0,
+  "max": 9,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_kfa",
+  "min": 0,
+  "max": 9,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_velw",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_l1_vela",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_l1_pdep",
+  "min": 0,
+  "max": 48,
+  "init": 24,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar1",
+  "min": 0,
+  "max": 99,
+  "init": 99,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar2",
+  "min": 0,
+  "max": 99,
+  "init": 60,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar3",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar4",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar5",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar6",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar7",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ar8",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al1",
+  "min": 0,
+  "max": 99,
+  "init": 99,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al2",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al3",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al4",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al5",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al6",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al7",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_al8",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_as",
+  "min": 0,
+  "max": 8,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ae",
+  "min": 1,
+  "max": 8,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr1",
+  "min": 0,
+  "max": 99,
+  "init": 70,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr2",
+  "min": 0,
+  "max": 99,
+  "init": 40,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr3",
+  "min": 0,
+  "max": 99,
+  "init": 60,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr4",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr5",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr6",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr7",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wr8",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl1",
+  "min": 0,
+  "max": 99,
+  "init": 60,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl2",
+  "min": 0,
+  "max": 99,
+  "init": 25,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl3",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl4",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl5",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl6",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl7",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_wl8",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ws",
+  "min": 0,
+  "max": 8,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_l1_we",
+  "min": 1,
+  "max": 8,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr1",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr2",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr3",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr4",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr5",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr6",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr7",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pr8",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl1",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl2",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl3",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl4",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl5",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl6",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl7",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pl8",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l1_ps",
+  "min": 0,
+  "max": 8,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_l1_pe",
+  "min": 1,
+  "max": 8,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wa",
+  "min": 0,
+  "max": 7,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wb",
+  "min": 0,
+  "max": 8,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_dcw",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_l2_kfw",
+  "min": 0,
+  "max": 9,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_kfa",
+  "min": 0,
+  "max": 9,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_velw",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_l2_vela",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_l2_pdep",
+  "min": 0,
+  "max": 48,
+  "init": 24,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar1",
+  "min": 0,
+  "max": 99,
+  "init": 99,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar2",
+  "min": 0,
+  "max": 99,
+  "init": 60,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar3",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar4",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar5",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar6",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar7",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ar8",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al1",
+  "min": 0,
+  "max": 99,
+  "init": 99,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al2",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al3",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al4",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al5",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al6",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al7",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_al8",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_as",
+  "min": 0,
+  "max": 8,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ae",
+  "min": 1,
+  "max": 8,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr1",
+  "min": 0,
+  "max": 99,
+  "init": 70,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr2",
+  "min": 0,
+  "max": 99,
+  "init": 40,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr3",
+  "min": 0,
+  "max": 99,
+  "init": 60,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr4",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr5",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr6",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr7",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wr8",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl1",
+  "min": 0,
+  "max": 99,
+  "init": 60,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl2",
+  "min": 0,
+  "max": 99,
+  "init": 25,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl3",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl4",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl5",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl6",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl7",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_wl8",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ws",
+  "min": 0,
+  "max": 8,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_l2_we",
+  "min": 1,
+  "max": 8,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr1",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr2",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr3",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr4",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr5",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr6",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr7",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pr8",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl1",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl2",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl3",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl4",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl5",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl6",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl7",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pl8",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_l2_ps",
+  "min": 0,
+  "max": 8,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_l2_pe",
+  "min": 1,
+  "max": 8,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_lsel",
+  "min": 0,
+  "max": 3,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_modm",
+  "min": 0,
+  "max": 2,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_oct",
+  "min": -1,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_d_oct",
+  "min": -3,
+  "max": 3,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_d_note",
+  "min": -11,
+  "max": 11,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_d_fine",
+  "min": -60,
+  "max": 60,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_vib_wave",
+  "min": 0,
+  "max": 3,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_vib_delay",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_vib_rate",
+  "min": 0,
+  "max": 99,
+  "init": 50,
+  "step": 1
+ },
+ {
+  "name": "g_vib_depth",
+  "min": 0,
+  "max": 99,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_chr",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_wdest",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_vmode",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_pvoices",
+  "min": 2,
+  "max": 8,
+  "init": 8,
+  "step": 1
+ },
+ {
+  "name": "g_legato",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_hold",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_glide",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bendv",
+  "min": 0,
+  "max": 12,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_hq",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_vol",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_tune",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ }
+]
